@@ -24,7 +24,8 @@ print(enemy_dict)
 # Bob is travelling at high speed and is in the Ferrari F1 Team. He's starting in Grid Position 1, and has currently progressed along the track by 30 units.
 
 print(enemy_dict["name"] + " is travelling at " + enemy_dict["speed"] + " speed and is in the " + enemy_dict[
-    "f1 team"].title() + " F1 Team. He's starting in Grid Position " + str(enemy_dict["grid position"]) + ", and has progressed along the track by " + str(
+    "f1 team"].title() + " F1 Team. He's starting in Grid Position " + str(
+    enemy_dict["grid position"]) + ", and has progressed along the track by " + str(
     enemy_dict["track_progress"]) + " units.")
 
 # A Python dictionary can be used to model an actual dictionary. However, to avoid confusion, let’s call it a glossary.
@@ -46,9 +47,8 @@ Coding_dic = {
     "int": "integer"
 }
 
-print("tuples: " + (Coding_dic["tuples"]))
-print("tuples:\n     " + (Coding_dic["tuples"]))
+# Print everything in Coding_dic using a for loop. Example output:
+# "Tuples: immutable and static list"
 
-
-for key,val in Coding_dic.items():
-    print(key.title()+":"+val)
+for key, val in Coding_dic.items():
+    print(key.title() + ": " + val)

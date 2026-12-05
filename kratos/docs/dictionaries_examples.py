@@ -48,3 +48,7 @@ Coding_dic = {
 
 print("tuples: " + (Coding_dic["tuples"]))
 print("tuples:\n     " + (Coding_dic["tuples"]))
+
+
+for key,val in Coding_dic.items():
+    print(key.title()+":"+val)

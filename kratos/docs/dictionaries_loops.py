@@ -23,5 +23,6 @@ for key in favorite_languages.keys():
 
 print()
 # Loop through only values: for <val> in <dict>.values()
-for val in favorite_languages.values():
-    print("value: " + val)
+print("All the favorite languages are:")
+for val in set(favorite_languages.values()):  # Use set(<iter>) to get rid of dupes
+    print(val.title())

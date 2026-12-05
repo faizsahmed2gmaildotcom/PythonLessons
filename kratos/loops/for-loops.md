@@ -109,7 +109,7 @@ for food in my_foods:
 
 If you're inside a loop (or just working with lists in general), remember the
 difference between *copying* a list and *reusing* the same list — you've seen
-this in `list-copy.py` and `list-nocopy.py`:
+this in `../iterables/lists/list-copy.py` and `../iterables/lists/list-nocopy.py`:
 
 ```python
 friend_foods = my_foods[:]  # a real copy — two separate lists

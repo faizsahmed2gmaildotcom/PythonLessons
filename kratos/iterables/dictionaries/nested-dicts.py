@@ -26,3 +26,4 @@ for i in range(100):
     thirty_aliens.append(alien_3)
 print(thirty_aliens)
 print(len(thirty_aliens))
+

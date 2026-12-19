@@ -1,7 +1,7 @@
 # 1. Make a list and print the following using list slicing:
 #    "The first three items in the list are: [<first 3 items>]"
 
-# List slicing: <list>[<start>:<end+1>:<step>]
+# List slicing: <list>[<start>:<end+step>:<step>]
 
 # 2. Modify 1. to print:
 #    "All other items in the list are: [<every other item>]"
